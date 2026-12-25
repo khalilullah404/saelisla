@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
- <title>Drelonza Seafood Exports - Fish &amp; Seafood Export from India | Khalilullah</title>
+  <title>Drelonza Seafood Exports - Fish &amp; Seafood Export from India | Khalilullah</title>
   <meta name="description" content="Drelonza Seafood Exports by Khalilullah - Trusted fish, crab, and seafood export from India" />
   <meta name="keywords" content="Fish Export India, Seafood Export India, Crab Export India, Fresh Fish Export" />
   <meta name="author" content="Khalilullah - Drelonza Seafood Exports" />
@@ -38,6 +38,14 @@
       align-items: center;
       gap: 12px;
       text-decoration: none;
+    }
+
+    .logo-img {
+      width: 44px;
+      height: 44px;
+      object-fit: cover;
+      border-radius: 8px;
+      border: 1px solid #e2c275;
     }
 
     .brand {
@@ -84,8 +92,16 @@
 
     .hero-logo {
       margin: 0 auto 18px;
-      width: 84px;
-      height: 84px;
+      width: 96px;
+      height: 96px;
+    }
+
+    .hero-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 1.5px solid #e2c275;
     }
 
     .hero h1 {
@@ -199,27 +215,12 @@
       flex-direction: column;
     }
 
-    .demo-visual {
-      height: 150px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: linear-gradient(145deg, #152238 0%, #0e141f 100%);
+    .item-photo {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
       border-bottom: 1px solid #1e2430;
-      color: #e2c275;
-      font-weight: 600;
-      letter-spacing: 0.6px;
-    }
-
-    .demo-badge {
-      font-size: 0.75rem;
-      color: #9fb0c8;
-      background-color: rgba(11, 14, 20, 0.75);
-      border: 1px solid #2b3850;
-      padding: 2px 9px;
-      border-radius: 999px;
+      display: block;
     }
 
     .item-body {
@@ -281,11 +282,7 @@
 
   <header>
     <a href="#" class="logo-wrap">
-      <svg width="40" height="40" viewBox="0 0 64 64" fill="none" aria-label="Drelonza Logo">
-        <circle cx="32" cy="32" r="29" stroke="#e2c275" stroke-width="2.5" />
-        <path d="M16 38C23 24 38 22 49 32C40 42 26 44 16 38Z" stroke="#e2c275" stroke-width="2.5" />
-        <circle cx="40" cy="31" r="2.2" fill="#e2c275" />
-      </svg>
+      <img src="logo.jpeg" alt="Drelonza Logo" class="logo-img" />
       <span class="brand">Drelonza</span>
     </a>
 
@@ -297,12 +294,7 @@
 
   <section class="hero">
     <div class="hero-logo">
-      <svg viewBox="0 0 84 84" fill="none" aria-label="Drelonza Emblem">
-        <circle cx="42" cy="42" r="38" stroke="#e2c275" stroke-width="2.5" />
-        <path d="M20 49C30 30 50 28 65 41C53 55 34 57 20 49Z" stroke="#e2c275" stroke-width="2.5" />
-        <path d="M25 57C36 62 49 62 60 56" stroke="#25D366" stroke-width="2" stroke-linecap="round" />
-        <circle cx="53" cy="40" r="3" fill="#e2c275" />
-      </svg>
+      <img src="logo.jpeg" alt="Drelonza Emblem" />
     </div>
 
     <h1>Drelonza</h1>
@@ -324,16 +316,13 @@
   </section>
 
   <div class="section-title">
-    <h2>Demo Seafood Showcase</h2>
-    <p>Sample visual cards for buyers — replace with real export photos once ready.</p>
+    <h2>Export Seafood Showcase</h2>
+    <p>Direct export-grade catch prepared for international buyers.</p>
   </div>
 
   <section class="catalog">
     <div class="item-card">
-      <div class="demo-visual">
-        <span>FRESH MARINE FISH</span>
-        <span class="demo-badge">Demo Preview</span>
-      </div>
+      <img src="reef fish.jpeg" alt="Seer and Reef Fish Export" class="item-photo" />
       <div class="item-body">
         <h3>Seer &amp; Reef Fish</h3>
         <p>Chilled and export-grade coastal catch prepared for bulk international orders.</p>
@@ -341,10 +330,7 @@
     </div>
 
     <div class="item-card">
-      <div class="demo-visual">
-        <span>MUD &amp; BLUE CRAB</span>
-        <span class="demo-badge">Demo Preview</span>
-      </div>
+      <img src="crab.jpeg" alt="Live and Frozen Crab Export" class="item-photo" />
       <div class="item-body">
         <h3>Live &amp; Frozen Crab</h3>
         <p>Carefully graded crabs packed to maintain freshness during transit.</p>
@@ -352,10 +338,7 @@
     </div>
 
     <div class="item-card">
-      <div class="demo-visual">
-        <span>SHRIMP &amp; PRAWNS</span>
-        <span class="demo-badge">Demo Preview</span>
-      </div>
+      <img src="prawns.jpeg" alt="Export Prawns" class="item-photo" />
       <div class="item-body">
         <h3>Export Prawns</h3>
         <p>Cleaned, sized, and cold-chain ready batches for global distributors.</p>
@@ -363,10 +346,7 @@
     </div>
 
     <div class="item-card">
-      <div class="demo-visual">
-        <span>SQUID &amp; CEPHALOPODS</span>
-        <span class="demo-badge">Demo Preview</span>
-      </div>
+      <img src="squid.jpeg" alt="Squid and Cuttlefish Export" class="item-photo" />
       <div class="item-body">
         <h3>Squid &amp; Cuttlefish</h3>
         <p>Consistent export specifications with direct quotation support.</p>
