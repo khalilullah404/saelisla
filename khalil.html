@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saelisla — Fish & Seafood Export from India | Khalilullah</title>
+  <meta name="description" content="Saelisla by Khalilullah — Trusted fish, crab, and seafood export from India to worldwide buyers. Contact on WhatsApp: +91 94438 20158." />
+  <meta name="keywords" content="Fish Export India, Seafood Export India, Crab Export India, Fresh Fish Exporter, Saelisla, Wholesale Seafood Export" />
+  <meta name="author" content="Khalilullah - Saelisla" />
+  <meta name="robots" content="index, follow" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #0b0e14;
+      color: #f4f4f6;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 8%;
+      border-bottom: 1px solid #1e2430;
+      background-color: #0e121a;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand {
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #e2c275;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      color: #e6ebf2;
+      text-decoration: none;
+      font-size: 0.9rem;
+      border: 1px solid #2b3446;
+      padding: 8px 14px;
+      border-radius: 5px;
+      transition: 0.25s;
+    }
+
+    .nav-btn.primary {
+      border-color: #e2c275;
+      color: #e2c275;
+    }
+
+    .nav-btn:hover {
+      background-color: #e2c275;
+      color: #0b0e14;
+      border-color: #e2c275;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 72px 8% 54px;
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .hero-logo {
+      margin: 0 auto 18px;
+      width: 84px;
+      height: 84px;
+    }
+
+    .hero h1 {
+      font-size: 2.9rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+      color: #ffffff;
+    }
+
+    .hero h2 {
+      font-size: 1.3rem;
+      color: #e2c275;
+      font-weight: 500;
+      margin-bottom: 14px;
+    }
+
+    .hero p.tagline {
+      font-size: 1.05rem;
+      color: #a8b1c0;
+      margin-bottom: 8px;
+    }
+
+    .hero p.owner {
+      font-size: 0.98rem;
+      color: #cfd5df;
+      letter-spacing: 0.8px;
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 6px;
+      font-size: 0.98rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: 0.25s;
+    }
+
+    .btn-whatsapp {
+      background-color: #25D366;
+      color: #0b0e14;
+    }
+
+    .btn-whatsapp:hover {
+      background-color: #1ebe5d;
+    }
+
+    .btn-call {
+      background-color: transparent;
+      color: #e2c275;
+      border: 1px solid #e2c275;
+    }
+
+    .btn-call:hover {
+      background-color: #e2c275;
+      color: #0b0e14;
+    }
+
+    .btn-email {
+      background-color: #171e2c;
+      color: #f4f4f6;
+      border: 1px solid #334059;
+    }
+
+    .btn-email:hover {
+      border-color: #e2c275;
+      color: #e2c275;
+    }
+
+    .section-title {
+      max-width: 1080px;
+      margin: 18px auto 22px;
+      padding: 0 8%;
+    }
+
+    .section-title h2 {
+      font-size: 1.5rem;
+      color: #e2c275;
+      margin-bottom: 4px;
+    }
+
+    .section-title p {
+      color: #9aa5b8;
+      font-size: 0.95rem;
+    }
+
+    .catalog {
+      max-width: 1080px;
+      margin: 0 auto 64px;
+      padding: 0 8%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .item-card {
+      background-color: #121722;
+      border: 1px solid #1e2430;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .demo-visual {
+      height: 150px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(145deg, #152238 0%, #0e141f 100%);
+      border-bottom: 1px solid #1e2430;
+      color: #e2c275;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+    }
+
+    .demo-badge {
+      font-size: 0.75rem;
+      color: #9fb0c8;
+      background-color: rgba(11, 14, 20, 0.75);
+      border: 1px solid #2b3850;
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .item-body {
+      padding: 18px;
+    }
+
+    .item-body h3 {
+      color: #ffffff;
+      font-size: 1.1rem;
+      margin-bottom: 6px;
+    }
+
+    .item-body p {
+      color: #a8b1c0;
+      font-size: 0.92rem;
+    }
+
+    .contact-card {
+      max-width: 640px;
+      margin: 0 auto 72px;
+      background-color: #121722;
+      border: 1px solid #1e2430;
+      border-radius: 10px;
+      padding: 32px;
+      text-align: center;
+    }
+
+    .contact-card h2 {
+      color: #e2c275;
+      margin-bottom: 16px;
+      font-size: 1.4rem;
+    }
+
+    .contact-card p {
+      color: #cfd5df;
+      margin-bottom: 9px;
+      font-size: 1rem;
+    }
+
+    .contact-card a {
+      color: #e2c275;
+      text-decoration: none;
+    }
+
+    .contact-card a.wa-link {
+      color: #25D366;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 8%;
+      border-top: 1px solid #1e2430;
+      color: #7c8596;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo-wrap">
+      <svg width="40" height="40" viewBox="0 0 64 64" fill="none" aria-label="Saelisla Logo">
+        <circle cx="32" cy="32" r="29" stroke="#e2c275" stroke-width="2.5" />
+        <path d="M16 38C23 24 38 22 49 32C40 42 26 44 16 38Z" stroke="#e2c275" stroke-width="2.5" />
+        <circle cx="40" cy="31" r="2.2" fill="#e2c275" />
+      </svg>
+      <span class="brand">Saelisla</span>
+    </a>
+
+    <div class="nav-actions">
+      <a href="mailto:export@saelisla.com?subject=Saelisla%20Export%20Inquiry" class="nav-btn">Email</a>
+      <a href="https://wa.me/919443820158?text=Hi%20Khalilullah%2C%20I%20am%20interested%20in%20Saelisla%20export." target="_blank" class="nav-btn primary">WhatsApp</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-logo">
+      <svg viewBox="0 0 84 84" fill="none" aria-label="Saelisla Emblem">
+        <circle cx="42" cy="42" r="38" stroke="#e2c275" stroke-width="2.5" />
+        <path d="M20 49C30 30 50 28 65 41C53 55 34 57 20 49Z" stroke="#e2c275" stroke-width="2.5" />
+        <path d="M25 57C36 62 49 62 60 56" stroke="#25D366" stroke-width="2" stroke-linecap="round" />
+        <circle cx="53" cy="40" r="3" fill="#e2c275" />
+      </svg>
+    </div>
+
+    <h1>Saelisla</h1>
+    <h2>Fish, Crab &amp; Seafood Export from India</h2>
+    <p class="tagline">Direct Sourcing &bull; Export Packaging &bull; Worldwide Buyers</p>
+    <p class="owner">Founded by Khalilullah &bull; Tamil Nadu, India</p>
+
+    <div class="btn-group">
+      <a href="https://wa.me/919443820158?text=Hi%20Khalilullah%2C%20I%20would%20like%20to%20discuss%20Fish%20and%20Seafood%20Export%20from%20India." target="_blank" class="btn btn-whatsapp">
+        Let’s chat on WhatsApp!
+      </a>
+      <a href="tel:+919443820158" class="btn btn-call">
+        Call: +91 94438 20158
+      </a>
+      <a href="mailto:export@saelisla.com?subject=Seafood%20Export%20Quote%20-%20Saelisla" class="btn btn-email">
+        Email Inquiry
+      </a>
+    </div>
+  </section>
+
+  <div class="section-title">
+    <h2>Demo Seafood Showcase</h2>
+    <p>Sample visual cards for buyers — replace with real export photos once ready.</p>
+  </div>
+
+  <section class="catalog">
+    <div class="item-card">
+      <div class="demo-visual">
+        <span>FRESH MARINE FISH</span>
+        <span class="demo-badge">Demo Preview</span>
+      </div>
+      <div class="item-body">
+        <h3>Seer &amp; Reef Fish</h3>
+        <p>Chilled and export-grade coastal catch prepared for bulk international orders.</p>
+      </div>
+    </div>
+
+    <div class="item-card">
+      <div class="demo-visual">
+        <span>MUD &amp; BLUE CRAB</span>
+        <span class="demo-badge">Demo Preview</span>
+      </div>
+      <div class="item-body">
+        <h3>Live &amp; Frozen Crab</h3>
+        <p>Carefully graded crabs packed to maintain freshness during transit.</p>
+      </div>
+    </div>
+
+    <div class="item-card">
+      <div class="demo-visual">
+        <span>SHRIMP &amp; PRAWNS</span>
+        <span class="demo-badge">Demo Preview</span>
+      </div>
+      <div class="item-body">
+        <h3>Export Prawns</h3>
+        <p>Cleaned, sized, and cold-chain ready batches for global distributors.</p>
+      </div>
+    </div>
+
+    <div class="item-card">
+      <div class="demo-visual">
+        <span>SQUID &amp; CEPHALOPODS</span>
+        <span class="demo-badge">Demo Preview</span>
+      </div>
+      <div class="item-body">
+        <h3>Squid &amp; Cuttlefish</h3>
+        <p>Consistent export specifications with direct quotation support.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-card">
+    <h2>Direct Export Desk</h2>
+    <p><strong>Brand:</strong> Saelisla</p>
+    <p><strong>Founder:</strong> Khalilullah</p>
+    <p><strong>Email:</strong> <a href="mailto:export@saelisla.com">export@saelisla.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+919443820158">+91 94438 20158</a></p>
+    <p><strong>WhatsApp:</strong> <a class="wa-link" href="https://wa.me/919443820158" target="_blank">wa.me/919443820158</a></p>
+  </section>
+
+  <footer>
+    &copy; 2026 Saelisla &bull; Khalilullah &bull; export@saelisla.com. All rights reserved.
+  </footer>
+
+</body>
+</html>
